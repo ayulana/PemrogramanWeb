@@ -1,10 +1,6 @@
-# Soal 1 — Aplikasi Pendaftaran Siswa Baru (v1)
+# Aplikasi Pendaftaran Siswa Baru
 
 **PHP Native + MySQL (mysqli)** — latihan dari materi *PHP: Hypertext Preprocessor* dan tutorial *PHP & MySQL* (petanikode).
-
-Referensi materi:
-- https://fajarbaskoro.blogspot.com/2017/04/php-hypertext-prepocessor.html
-- https://www.petanikode.com/tutorial-php-mysql/
 
 ---
 
@@ -93,11 +89,3 @@ Halaman admin memanggil `wajib_login()`; jika session kosong, pengguna dialihkan
 5. Buka `http://localhost/pendaftaran-siswa/`.
 6. Login admin: **admin / admin123** (ganti segera untuk penggunaan nyata).
 
-## 6. Catatan Keamanan di v1
-- SQL Injection dicegah dengan prepared statement.
-- XSS dicegah dengan `e()`.
-- Upload dibatasi ekstensi & ukuran, nama file diacak, folder upload tidak boleh mengeksekusi PHP.
-- **Keterbatasan** (diperbaiki di Soal 2): belum ada CSRF token, belum ada pembatasan percobaan login, validasi upload hanya berdasar ekstensi, aksi hapus lewat GET, belum ada role/hak akses berbeda.
-
-## 7. Ide Pengembangan
-Pencarian & pagination, validasi lebih ketat, kuota, pembayaran, dan seleksi otomatis → lihat **Soal 2 (PPDB v2)**.
