@@ -51,7 +51,7 @@ Di luar cakupan: notifikasi email/WhatsApp, pembayaran dengan banyak cicilan, in
 - Rekap pembayaran, ekspor CSV, log aktivitas.
 
 ### 6.3 Aturan Bisnis
-| # | Aturan |
+|   | Aturan |
 |---|---|
 | B1 | Pendaftaran hanya jika ada gelombang **aktif** dan tanggal hari ini ∈ [mulai, selesai] |
 | B2 | Usia per 1 Juli tahun ajaran harus 13–20 tahun |
@@ -100,29 +100,9 @@ Browser ─► PHP (halaman) ─► PDO ─► MySQL
               └◄── /api/midtrans-notify.php ◄──webhook── Midtrans
 ```
 
-## 8. Rencana Implementasi
-| Fase | Durasi | Pekerjaan | Hasil |
-|---|---|---|---|
-| 1. Analisis & desain | Minggu 1 | Kumpulkan kebutuhan, aturan bisnis, ERD, wireframe | Dokumen spesifikasi ini |
-| 2. Fondasi | Minggu 2 | Skema DB, bootstrap (session, PDO, CSRF, header), layout, auth + RBAC | Login & kerangka |
-| 3. Fitur publik | Minggu 3 | Beranda, formulir + validasi + upload, nomor otomatis | Pendaftaran berjalan |
-| 4. Pembayaran | Minggu 4 | Integrasi Midtrans sandbox, webhook, simulator, cek status | Alur bayar otomatis |
-| 5. Back office | Minggu 5 | Dashboard, pendaftar, verifikasi, master data, ekspor | Panel panitia |
-| 6. Seleksi & pengumuman | Minggu 6 | Algoritma peringkat, kuota, cadangan, kontrol pengumuman | Seleksi otomatis |
-| 7. Pengujian & hardening | Minggu 7 | Uji fungsional, uji keamanan, uji beban ringan, perbaikan | Laporan uji |
-| 8. Deploy & pelatihan | Minggu 8 | Hosting + HTTPS, ganti akun default, pelatihan panitia, go-live | Sistem produksi |
-
-## 9. Risiko & Penanganan
-| Risiko | Penanganan |
-|---|---|
-| Lonjakan pendaftar di hari terakhir | Indeks DB, pagination, uji beban, hosting memadai |
-| Webhook gagal diterima | Midtrans mengirim ulang; pemrosesan idempoten; halaman admin untuk cek manual |
-| Kebocoran data pribadi | HTTPS wajib, file di luar web root, RBAC, audit log, batasi akses server |
-| Salah input data | Validasi ketat + panitia dapat menolak dengan alasan |
-
-## 10. Kriteria Penerimaan
+## 8. Kriteria Penerimaan
 - Calon siswa dapat daftar → bayar → cek status tanpa bantuan.
 - Pembayaran sukses otomatis mengubah status menjadi *Terbayar*.
 - Seleksi menghasilkan lulus/cadangan/tidak lulus sesuai aturan B8.
 - Panitia/keuangan tidak dapat membuka menu di luar perannya.
-- Seluruh uji keamanan pada §6.4 lolos.
+- Seluruh uji keamanan lolos
