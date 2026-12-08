@@ -1,6 +1,10 @@
 # Aplikasi Pendaftaran Siswa Baru
 
-**PHP Native + MySQL (mysqli)** — latihan dari materi *PHP: Hypertext Preprocessor* dan tutorial *PHP & MySQL* (petanikode).
+**PHP Native + MySQL (mysqli)** 
+
+- Nama: Mas Ayu Lana Afiah
+- NRP: 5025251064
+- Kelas: Pemrograman Web B
 
 ---
 
