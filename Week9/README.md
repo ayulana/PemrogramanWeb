@@ -11,7 +11,7 @@
 ## 1. Materi yang Dibahas
 
 ### A. Dasar PHP
-| Topik | Penjelasan singkat | Dipakai di file |
+| Topik | Penjelasan singkat | File yang dipakai |
 |---|---|---|
 | Apa itu PHP | Bahasa *server-side*: kode dijalankan di server, browser hanya menerima HTML | semua `.php` |
 | Tag & sintaks | `<?php ... ?>`, `echo`, akhir baris dengan `;` | semua |
@@ -40,7 +40,7 @@
 ## 2. Struktur File
 
 ```
-soal-1-pendaftaran-siswa-v1/
+pendaftaran-siswa/
 ├── database.sql             # skema DB + akun admin awal
 ├── config.php               # koneksi DB, session, helper e() & wajib_login()
 ├── partials.php             # header & footer HTML (dipakai ulang)
@@ -93,3 +93,13 @@ Halaman admin memanggil `wajib_login()`; jika session kosong, pengguna dialihkan
 5. Buka `http://localhost/pendaftaran-siswa/`.
 6. Login admin: **admin / admin123** (ganti segera untuk penggunaan nyata).
 
+## 6. Hasil
+<img width="778" height="436" alt="Screenshot 2026-12-08 222818" src="https://github.com/user-attachments/assets/2ea3fe2a-744a-4a6d-9e4e-39b7b08102ea" />
+
+<img width="959" height="438" alt="Screenshot 2026-12-08 222628" src="https://github.com/user-attachments/assets/e38429ba-02f6-405c-b604-9e6cb96fd8ff" />
+
+<img width="475" height="470" alt="Screenshot 2026-12-08 222709" src="https://github.com/user-attachments/assets/41e37002-cbc4-4f2f-9d3b-98fbf96113eb" />
+
+<img width="478" height="438" alt="Screenshot 2026-12-08 222728" src="https://github.com/user-attachments/assets/574ede0c-5224-4b09-b2bb-6e73952a108f" />
+
+<img width="959" height="467" alt="Screenshot 2026-12-08 222755" src="https://github.com/user-attachments/assets/79f2f226-057b-4009-98e9-1e28543791bd" />
