@@ -15,7 +15,6 @@ if ($nama === '' || $alamat === '' || $sekolah === '' || !in_array($jk, ['laki-l
     exit;
 }
 
-// Upload dokumen (opsional) dengan validasi ekstensi & ukuran
 $namaFile = null;
 if (!empty($_FILES['dokumen']['name'])) {
     $ext = strtolower(pathinfo($_FILES['dokumen']['name'], PATHINFO_EXTENSION));
@@ -27,7 +26,6 @@ if (!empty($_FILES['dokumen']['name'])) {
     move_uploaded_file($_FILES['dokumen']['tmp_name'], __DIR__ . "/uploads/" . $namaFile);
 }
 
-// Prepared statement -> aman dari SQL Injection
 $stmt = mysqli_prepare($db, "INSERT INTO calon_siswa (nama, alamat, jenis_kelamin, agama, sekolah_asal, dokumen) VALUES (?,?,?,?,?,?)");
 mysqli_stmt_bind_param($stmt, "ssssss", $nama, $alamat, $jk, $agama, $sekolah, $namaFile);
 
