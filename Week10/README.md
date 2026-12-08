@@ -1,8 +1,8 @@
 # PPDB Online SMK Nusantara (v2)
 
-Nama: Mas Ayu Lana Afiah
-NRP: 5025251064
-Kelas: Pemrograman Web B
+- Nama: Mas Ayu Lana Afiah
+- NRP: 5025251064
+- Kelas: Pemrograman Web B
 
 > 📄 Dokumen spesifikasi proyek lengkap (Nama, Deskripsi, Tujuan, Fitur, Rencana Implementasi): **[SPESIFIKASI.md](SPESIFIKASI.md)**
 
@@ -145,13 +145,13 @@ PPDB_BASE='' PPDB_APP_URL='http://127.0.0.1:8080' php -S 127.0.0.1:8080
 ---
 
 
-## 7. Contoh Pemakaian API
-```bash
-curl http://localhost/ppdb-v2/api/jurusan.php
-# {"tahun_ajaran":"2027/2028","gelombang_aktif":"Gelombang 1","data":[{"kode":"RPL","nama":"Rekayasa Perangkat Lunak","kuota":72,"jumlah_pendaftar":3}, ...]}
+## 7. Hasil
+<img width="776" height="409" alt="Screenshot 2026-12-08 225137" src="https://github.com/user-attachments/assets/cdddd320-cedb-4f6a-a604-9b6a073f57ab" />
 
-curl "http://localhost/ppdb-v2/api/status.php?no=PPDB-2027-0001&token=1844df9c3f"
-# {"no_pendaftaran":"PPDB-2027-0001","nama":"Budi","status":"terverifikasi","label":"Terverifikasi"}
-```
+<img width="959" height="439" alt="Screenshot 2026-12-08 225246" src="https://github.com/user-attachments/assets/7426f604-e284-466c-9499-82114b18e885" />
+
+<img width="959" height="440" alt="Screenshot 2026-12-08 225528" src="https://github.com/user-attachments/assets/375445c9-b562-47e8-8c6d-e09252c84181" />
+
+<img width="959" height="440" alt="Screenshot 2026-12-08 225651" src="https://github.com/user-attachments/assets/e4e9838e-ac6f-4e94-aeea-9b474f2beeb2" />
 
 ---
