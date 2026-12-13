@@ -1,0 +1,3 @@
+# Agar URL /api/pelanggan, /api/transaksi/3, dst. bekerja di Apache (XAMPP/Laragon)
+RewriteEngine On
+RewriteRule ^api/(.*)$ api.php?route=$1 [QSA,L]
