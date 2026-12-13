@@ -1,4 +1,4 @@
-# Tugas 3 – Membuat Laporan PDF dari Database MySQL
+# Membuat Laporan PDF dari Database MySQL
 
 - Nama: Mas Ayu Lana Afiah
 - NRP: 5025251064
