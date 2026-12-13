@@ -158,3 +158,16 @@ laundrycrafty/
 ```
 
 ## Hasil 
+<img width="959" height="436" alt="Screenshot 2026-12-13 123205" src="https://github.com/user-attachments/assets/85be76fd-9a27-480a-9c4c-d4e088dfc1d7" />
+<img width="951" height="438" alt="Screenshot 2026-12-13 124816" src="https://github.com/user-attachments/assets/5ac4b09d-3d26-4244-b577-a160205cb23c" />
+<img width="779" height="435" alt="Screenshot 2026-12-13 124829" src="https://github.com/user-attachments/assets/af2eb93e-fac6-442e-b0f8-496a93acabaf" />
+<img width="959" height="472" alt="Screenshot 2026-12-13 122740" src="https://github.com/user-attachments/assets/3dde02b1-4fa1-4256-8a94-bc93cb868d97" />
+<img width="959" height="452" alt="Screenshot 2026-12-13 122758" src="https://github.com/user-attachments/assets/b32d0e07-2321-4856-8cd6-b3c9290b1c6d" />
+<img width="959" height="444" alt="Screenshot 2026-12-13 122805" src="https://github.com/user-attachments/assets/cdda74c7-9a96-49c4-9602-5329e404225e" />
+<img width="957" height="439" alt="Screenshot 2026-12-13 122815" src="https://github.com/user-attachments/assets/381c802e-0cd8-4260-8424-356fd352720a" />
+<img width="959" height="437" alt="Screenshot 2026-12-13 122824" src="https://github.com/user-attachments/assets/3b55accb-a97a-457f-b5a1-153c2b9953e6" />
+<img width="956" height="427" alt="Screenshot 2026-12-13 122908" src="https://github.com/user-attachments/assets/24185ca5-cc24-448d-830b-8da5c43ab2a8" />
+<img width="959" height="437" alt="Screenshot 2026-12-13 122925" src="https://github.com/user-attachments/assets/f6c90416-6842-441b-b407-5e75958688d2" />
+<img width="958" height="441" alt="Screenshot 2026-12-13 122935" src="https://github.com/user-attachments/assets/7ed0d43d-95b2-49c4-a153-355288e50614" />
+<img width="959" height="437" alt="Screenshot 2026-12-13 123008" src="https://github.com/user-attachments/assets/870a8669-e54a-40c1-8096-8e365bebe40d" />
+<img width="959" height="439" alt="Screenshot 2026-12-13 123028" src="https://github.com/user-attachments/assets/45d65c60-0352-4aa0-8da3-26b2224e6ed2" />
