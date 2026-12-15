@@ -6,6 +6,8 @@ Aplikasi ini mengelola data barang, kategori, dan supplier, mencatat stok masuk 
 
 ## Tim
 
+Team Name: Nama Timnya Apa
+
 | Nama | NIM |
 |---|---|
 | Sanchia Revana Koasasi | 5025251060 |
