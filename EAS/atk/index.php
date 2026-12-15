@@ -1,5 +1,14 @@
 <?php
-require 'config.php'; auth(); head('Dashboard');
+require 'config.php';
+
+if (empty($_SESSION['user'])) {
+    header('Location: home.php');
+    exit;
+}
+
+auth();
+head('Dashboard');
+
 $n = fn($s) => (int)q($s)->fetchColumn(); $J = fn($x) => json_encode($x, JSON_HEX_TAG | JSON_HEX_AMP);
 $low = $n('SELECT COUNT(*) FROM barang WHERE stok<=stok_min'); $rs = restock(5);
 $bar = q('SELECT nama,stok,stok_min FROM barang ORDER BY stok-stok_min LIMIT 10')->fetchAll();
