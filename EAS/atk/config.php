@@ -1,8 +1,21 @@
 <?php
-session_start(); date_default_timezone_set('Asia/Jakarta');
-$db = new PDO('mysql:host=localhost;dbname=db_atk;charset=utf8mb4', 'root', '', [
-  PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC, PDO::ATTR_EMULATE_PREPARES => false,
-  PDO::MYSQL_ATTR_INIT_COMMAND => "SET time_zone='+07:00'"]);
+session_start();
+date_default_timezone_set('Asia/Jakarta');
+
+$dbUrl = parse_url(getenv('DATABASE_URL'));
+
+$db = new PDO(
+    "mysql:host={$dbUrl['host']};port={$dbUrl['port']};dbname=" . ltrim($dbUrl['path'], '/') . ";charset=utf8mb4",
+    rawurldecode($dbUrl['user']),
+    rawurldecode($dbUrl['pass']),
+    [
+        PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+        PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        PDO::ATTR_EMULATE_PREPARES => false,
+        PDO::MYSQL_ATTR_INIT_COMMAND => "SET time_zone='+07:00'"
+    ]
+);
+
 $_SESSION['csrf'] ??= bin2hex(random_bytes(16));
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && !hash_equals($_SESSION['csrf'], $_POST['csrf'] ?? '')) exit('Sesi tidak valid, muat ulang halaman.');
 function q($sql, $p = []) { global $db; $s = $db->prepare($sql); $s->execute($p); return $s; }
