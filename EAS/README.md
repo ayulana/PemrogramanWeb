@@ -13,8 +13,11 @@ Team Name: Nama Timnya Apa
 | Sanchia Revana Koasasi | 5025251060 |
 | Mas Ayu Lana Afiah | 5025251064 |
 
-## Deployment
-[SIMATK Website](https://pemrogramanweb-z87j.ethiodeploy.app/)
+## Source Code & Deployment
+
+[**Source Code**](atk/)
+<br>
+[**SIMATK Website**](https://pemrogramanweb-z87j.ethiodeploy.app/)
 
 ## Landing Page
 
