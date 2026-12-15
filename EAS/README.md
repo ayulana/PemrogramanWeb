@@ -13,6 +13,9 @@ Team Name: Nama Timnya Apa
 | Sanchia Revana Koasasi | 5025251060 |
 | Mas Ayu Lana Afiah | 5025251064 |
 
+## Deployment
+[SIMATK Website](https://pemrogramanweb-z87j.ethiodeploy.app/)
+
 ## Landing Page
 
 <img width="948" height="539" alt="Screenshot 2026-12-15 224954" src="https://github.com/user-attachments/assets/30ca092c-19f3-4d41-b635-2d9a5eb73bf1" />
