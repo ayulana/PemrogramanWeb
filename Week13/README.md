@@ -40,6 +40,7 @@ Fitur login multi-user dibuat pada folder `login_multiuser/` dan menggunakan dat
 | Pengurus | `pengurus` | `Pengurus@123` | Melihat rekap penerimaan tanpa mengubah data. |
 
 ## Hasil/Preview
+<img width="956" height="438" alt="Screenshot 2026-12-13 200939" src="https://github.com/user-attachments/assets/60200b42-896e-4de8-a8dd-9c6e695f934a" />
 
 ## Cara Kerja
 

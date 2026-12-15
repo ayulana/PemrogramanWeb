@@ -83,6 +83,11 @@ Superadmin
 Panitia
 - panitia: Panitia@12345
 
+## Hasil/Preview
+<img width="959" height="437" alt="Screenshot 2026-12-13 201406" src="https://github.com/user-attachments/assets/c295bba2-e80b-4f71-afde-74ae63277e25" />
+<img width="476" height="355" alt="Screenshot 2026-12-13 201326" src="https://github.com/user-attachments/assets/c742891f-5378-4f5f-9d99-45bf8828d982" />
+<img width="959" height="332" alt="Screenshot 2026-12-13 201357" src="https://github.com/user-attachments/assets/12a5e4a7-b83e-4613-9d6d-d4bdb8c70eac" />
+
 ## Penanganan Encoding
 
 Font standar FPDF menggunakan encoding Windows-1252, sedangkan data dari database dapat menggunakan UTF-8. Oleh karena itu, teks dikonversi terlebih dahulu melalui fungsi `t()` sebelum ditulis ke dokumen PDF.

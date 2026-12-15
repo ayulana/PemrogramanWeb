@@ -10,7 +10,7 @@
 
 Tugas ini mengembangkan fitur upload pas foto pada formulir pendaftaran PPDB Online SMK Nusantara. Foto yang diunggah divalidasi, diperbaiki orientasinya, dipotong, dan diubah ukurannya agar sesuai dengan ketentuan pas foto 3x4.
 
-Fitur ini melanjutkan formulir pendaftaran yang sudah dibuat di [Tugas week 10]().
+Fitur ini melanjutkan formulir pendaftaran yang sudah dibuat di [Tugas week 10](https://github.com/ayulana/PemrogramanWeb/tree/main/Week10).
 
 ## Tujuan Pembelajaran
 
@@ -20,6 +20,9 @@ Fitur ini melanjutkan formulir pendaftaran yang sudah dibuat di [Tugas week 10](
 4. Menampilkan pratinjau foto sebelum formulir dikirim.
 
 ## Hasil / Preview
+<img width="958" height="397" alt="Screenshot 2026-12-13 195831" src="https://github.com/user-attachments/assets/ccd5b0a8-1da9-4890-9e07-47ea831c3f27" />
+<img width="751" height="146" alt="Screenshot 2026-12-13 194541" src="https://github.com/user-attachments/assets/4bfb91e9-9246-4573-b908-8252818f1037" />
+<img width="959" height="437" alt="Screenshot 2026-12-13 195821" src="https://github.com/user-attachments/assets/e1fcd180-79f5-4713-9076-248e9a7fddb9" />
 
 
 ## Fitur Utama
